@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula JS: Saída de Dados e Consola</title>
+    <!-- Ligação ao ficheiro de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Saída de Dados em JavaScript</h1>
+        <p>Abre a consola do navegador (tecla <strong>F12</strong> ou botão direito > <strong>Inspecionar</strong> > separador <strong>Consola</strong>) para veres os registos ocultos.</p>
+
+        <!-- Botões para testar os diferentes métodos de saída -->
+        <div class="botoes">
+            <button onclick="mostrarNaConsola()">1. Enviar para a Consola</button>
+            <button onclick="mostrarAlerta()">2. Mostrar Alerta (Pop-up)</button>
+            <button onclick="mostrarNaPagina()">3. Escrever na Página (DOM)</button>
+        </div>
+
+        <!-- Área onde o JavaScript vai inserir texto dinamicamente -->
+        <div id="caixa-resultado" class="resultado">
+            O resultado aparecerá aqui...
+        </div>
+    </div>
+
+    <!-- Ligação ao ficheiro JavaScript no final do body para garantir que o HTML já carregou -->
+    <script src="script.js"></script>
+</body>
+</html>
